@@ -1,5 +1,11 @@
 # How to read an impact
 
+[![Two in-game crash tests show the driver’s door folding around a pole, a cross section during impact and an open door tearing free](media/crash-lab.gif)](https://github.com/Davcca/proving-ground/releases/download/v1.118/Proving-Ground-Crash-Lab.mp4)
+
+**Watch the rebound.** In the first test, the outer door panel moves 257 mm at peak compression. It springs back about 10 cm. The second test starts with the door open. The bottom edge scrapes the ground 13 ms before the door comes free.
+
+[Watch at 50 fps with sound · 8 s](https://github.com/Davcca/proving-ground/releases/download/v1.118/Proving-Ground-Crash-Lab.mp4) · [Measurements](doors.md) · [Hinge tests](panels.md) · [Vehicle credits](../assets/Highland.txt) · [Play Proving Ground](../README.md)
+
 ## Three short experiments
 
 **Find the fold.** Open **Q → 1** for the 32 km/h driver's side pole. Use **N** for first contact, **R** for peak force, **T** for peak displacement and **F** for the last frame. Hide the target with **G**, hold a view fixed and toggle the original shape with **Y**. Cycle **V** to compare movement, contact and material. Use **S** for a section and **K / L** to move the plane in 25 mm steps. Press **O** for the contact print on the post. Change the aim with **A / D**. The folded region will follow the post.

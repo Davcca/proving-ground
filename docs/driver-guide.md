@@ -108,7 +108,7 @@ From a Slide school result, select the kick with **← / →**. Click **L3** or 
 * In any ordinary replay, close the graphs and press **L3 / W** for [What if?](#what-if). Look at the bottom for **Steering time** or **Pedal time**. Each appears when the input varies. You can move the accelerator and brake together to see how much distance you covered before and during braking.
 * **X / Space** in the timing editor switches between the whole drive and just the part from the replay cursor, if the input changes later. Slide school sets that cursor 480 ms before the selected kick. The nearest command holds at either end of the chosen interval. The test keeps the original duration. Gears, parking brake, assists, faults and switches all stay on their original ticks.
 
-One scripted snow run cleared seven gates with a correction at 304 ms. The same trace 100 ms earlier or later cleared one. That result depends on the exact driving line and how the wheel comes back to centre. All 28 comparisons · Menu checks
+One scripted snow run cleared seven gates with a correction at 304 ms. The same trace 100 ms earlier or later cleared one. That result depends on the exact driving line and how the wheel comes back to centre. [All 28 comparisons](retime.md) · [Menu checks](../tests/slide_view.mm)
 
 ### Catch the slide
 
