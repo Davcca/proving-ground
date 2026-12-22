@@ -1,0 +1,691 @@
+PROVING GROUND
+A single-player driving lab for Apple silicon
+
+Free Mac edition 1.118 • Apple silicon • macOS 13 or later
+Unzip the download, then drag Proving Ground.app to Applications.
+This build is ad hoc signed. It has not been notarized by Apple.
+Check the download against the SHA-256 on the GitHub release page.
+If macOS cannot verify the developer, see Apple's guidance before
+deciding whether to allow this specific app in Privacy & Security.
+https://support.apple.com/102445
+
+Open Proving Ground.app. Press Menu or Tab in the garage for Discover.
+Browse 66 activities with the D-pad or arrow keys. Press A or Return
+to try one. L3 or G surprises you with a different activity. Pin up to six
+with Y or R and go one page left from Start here to find them again.
+Two pages left opens Mountains. Practice the first gravel jump there,
+or open the full Mountain Tour board with X or Space. Three pages
+left from Start here takes you to Terrain for soft ground and climbs.
+Four pages left opens Wind. Try Call it at 75 km/h for a trick shot,
+or catch two slides in Countersteer. A or Return drives. X or Space
+opens the lane editor.
+
+Start with Ten pins. Coast at 66 km/h until you touch the ball, then
+brake before the red line. Try Weightless at 131 km/h, hands off. Change
+the entry speed by 1 km/h in Starting line and see what happens.
+
+For a guided tour, choose Driver guide. First drives has six
+short challenges. Experiments has six places to try without a timer.
+Deep dives adds six more, from splitting a tire across ice and asphalt
+to flying upside down. Use LB or RB or the arrow keys to change pages.
+Pause a preview with X or Space. Press Y or W on any lesson
+to compare the same drive with one change. Try Catch the pole for a
+softer body or Hold a slide to see what traction control changes.
+
+For a quick drive, choose Free drive with A or Return. On a controller,
+steer with the left stick, accelerate with RT and brake with LT. Use X
+to switch between drive and reverse when nearly stopped. Y gives you
+a fresh car. With a keyboard, use WASD, G and R.
+
+Try Back it in, the fifth Precision challenge. Go past the marked
+bay and stop. Shift to reverse and press RT or W gently. The lines
+on the camera estimate where the rear corners will go at this steering
+angle. The three bars show the side of a possible rear bumper contact
+in the next two meters. Leave room for the front to swing. The forecast
+holds obstacles still and cannot predict sliding on a slippery road.
+
+In the cockpit, look around with the right stick to use both door
+mirrors. Reverse brings the camera onto the dashboard. Close the trunk
+to use it. Other views get a small inset. You can turn these views off
+in Setup, under View.
+
+You can change the driving controls. Press Options or O for Setup and
+choose Input, then X or Space. Use LB or RB or the arrow keys to find
+a page. Select a row with A or Return and press the new button or key
+to trade places with its current action. Menu or Esc cancels a press.
+When you finish, use B or Esc to save. X or Space undoes the last edit.
+Menus use the standard controls. Key labels follow US key positions.
+To quit from the title, press B or Esc, then confirm with A or Return.
+
+Press RT or 7 on the title or pause screen to open the Driver log.
+Use LB and RB or the arrow keys to browse your 64 tests and programs.
+Press X or Space to find the next unfinished one. Y or R finds a
+finish you can improve. If you have a day in progress, RT or 7 finds
+its saved start. A or Return opens the brief. Press it again to drive.
+You can try everything from the start.
+
+Chase a personal best
+
+Press D-pad right at the title, or click the left stick in Pause or
+the Driver log. On a keyboard press 9 in those menus. Highlights
+remembers twelve things you can do in the car, even in Free drive.
+
+Try Weightless. Move down two rows from Long haul. Press A or Return
+to set up the High Loop at 131 km/h. Confirm the start and let go of
+the controls. Can you see daylight between the tires and the track?
+Now try 132 km/h. Watch the four loads at bottom left.
+
+Pick a highlight with up and down. LB and RB or the left and right
+arrows change the group. Y or R finds an unfinished goal. A or Return
+shows a suggested start. You can adjust it before driving. The weather
+is just for that run and its retries. The meter compares your attempt
+with the target or your previous best.
+
+X or Space opens a saved replay at the key frame. Try the normal replay
+controls, photo mode or What if? Press B or Esc to get back to the
+parked car. Taking over a replay replaces the parked drive.
+
+Options or O in Highlights turns automatic recording of new bests on
+or off. The short replays stay on this Mac in the Highlights folder
+inside the game data folder. They use none of the eight save slots.
+
+Drive to another test
+
+In Free drive, press D-pad left or M. Choose a start, then press
+Options or O for Route. A or Return adds directions to your drive.
+You keep your current car, damage, charge, recording and weather.
+Y or R toggles the road arrows in the preview. To clear a route,
+open the same preview and press X or Space. B or Esc cancels an edit.
+
+Try going from Asphalt climb to Ice descent in The Quarry. Use the
+asphalt to climb. Cross the summit at walking speed, then turn onto
+the ice. Watch for turn and surface hints beside your route. The
+line follows the original ground and cannot see a cone you knocked
+into the way. If you miss a turn, it looks for another way through.
+Use the normal Drive button on the map for a fresh test or a score.
+
+Learn from a gold run
+
+Open Challenges with D-pad right or J during a drive. Highlight any
+of the 40 tests and press the right stick or G to watch an example.
+After your own attempt, use the same button on the result screen to
+compare the two drives. B or Esc returns to your test.
+
+Try Precision first. Find the moment the example starts braking and
+check its speed. Stop and play with A or Space. Jump between cues with
+LB and RB or the brackets. Use up and down to change speed, left and
+right for 0.1 seconds and the triggers or comma and period for 2 ms.
+Press X or C for another camera. Click the left stick or press T
+during a comparison to match the distance along each car's own path.
+
+Once the example finishes driving, press Y or R to try against its
+ghost. Your own setup still applies. Watching costs you no progress.
+
+Chase gold shows the example driver's path in all 40 challenges.
+Mint arrows mark throttle, white arrows mark lift and orange stripes
+mark braking. The example's speed and pedals follow your position.
+The white tick on the pedal bar is yours. A positive speed gap means
+you are going faster. Keep an eye on how many metres you have until
+the example starts braking. Try Rain check first. You can turn the
+bar or the whole driving line off in Setup > View > Gold guide.
+
+The Apron, High Loop and The Works have an example at every start.
+On the map, flick the right stick up or down or press G. Try Spot kick
+and watch the ball after contact. Press Y or R to copy the example's
+launch settings to the map. A or Return starts your own attempt.
+
+Once you have a result, open the map again with D-pad left or M.
+Watch the same test to compare. Click the left stick or press T to
+line up a hit, the first trip over the crown or the first loaded deck
+when both runs reach it.
+
+Things to try
+
+1. Visit The Quarry with Y or 3 at the title. Choose the cross-axle
+   crawl and use X or Space for a rolling start. Try to keep the car
+   between 9 and 12 km/h. D-pad up or V opens the wheel readouts.
+   For a view from the driver's seat, use RB to cycle to the cockpit
+   or press 2. Hide the overlay with R3 or U. D-pad up or V now
+   switches the car's own screen between the map, grip circles,
+   drive and brake torque, acceleration and wheel loads.
+
+   Next, try Rock garden. Take one pass at 14 km/h, then repeat
+   faster. Use the wheel loads to spot a tire leaving the ground.
+   In Highlights, look for Balancing act to try a diagonal lift.
+
+2. While driving, open Challenges with D-pad right or J. Use LB and RB or the arrow
+   keys to find Winter. In Sideways the assists let go. Turn and catch
+   a slide between 10 and 65 degrees above 15 km/h. Ease off before
+   you spin and see how many seconds you can hold.
+
+3. Under Flight & impact try Off center. Aim right of the pole and
+   watch the left side take the hit. Use RB or Q on the result screen
+   to see it again in the lab. Open the tools with Menu or H.
+
+4. Press L3 or 4 at the title for The Apron. Tap the first pin in
+   Chain reaction and brake before the red line. Try bowling at
+   different speeds or aim a ball between the posts. Move the left
+   stick sideways or press A and D to set an approach angle. D-pad
+   left and right or the arrow keys change speed. Adjust by 1 km/h
+   with the triggers or comma and period. Y or R resets both settings
+   on the map and retries the same shot while driving.
+
+5. In Setup, open Car and move up twice to Suspension. X or Space
+   opens the suspension bench. Use the triggers or left and right
+   to move the wheel. Switch axles with up and down. Steer the
+   front wheel with the left stick or A and D. Try the three kits
+   with LB and RB or Tab. B or Esc returns to Setup. Your selection
+   applies to the next start. Take the road car over the tabletop
+   jump and compare Raised in What if? to see both landings together.
+
+6. Press R3 or 5 at the title for High Loop. Choose All four with A
+   or Return. Let go of the controls to coast through at 136 km/h.
+   Most of the time the track is carrying more than the weight of the
+   car. Watch what happens as you go over the top. In Weightless, try
+   reducing the rolling speed by 1 km/h at a time. The longest spell
+   with four tires off the deck counts if you land without scraping.
+   Change suspension with the left stick or A and D on the map.
+   These changes apply to the loop only. Select My car to try your own
+   setup. Zero to zero starts from rest and ends in the mint box.
+   Return ticket gives you 90 seconds to turn and take the loop back.
+
+7. In Setup, open Car and select Tread depth. Press X or Space for a
+   100 km/h braking comparison in a downpour. The other car starts
+   with 1.6 mm of tread if yours is new. With worn tires the other
+   car gets a fresh set. Press A or Return again to see both cars.
+   The water graph shows how much grip each tire loses to water.
+   On the Weather row the comparison changes only the sky and road.
+
+8. Press LT or 6 at the title for The Works. In Dead center, roll
+   onto the deck at 20 km/h. Brake just before the balance point
+   and hold the brake for 1.5 seconds. If the screen says Reverse,
+   you have gone too far. Try Split decision at 17 km/h and watch
+   the two rails tip at different times. With Piano keys, hold the
+   center line as all twelve plates turn under you. Mind the gap
+   rewards distance, but a single tire over 30 kN ends the attempt.
+   Retry with Y or R to reset the car and all the moving decks.
+   The cockpit screen shows pitch and vertical speed at each tire.
+   In replay, press X or Tab for graphs. From Tire load, press LB or
+   the left bracket key for deck pitch, then again for vertical
+   speed. Close the graphs. Press L3 or W for What if? and try the
+   same drive with the resistance at each pivot cut in half. Your
+   car settings and the recorded pedals and steering stay the same.
+
+9. In The Quarry, pick Split climb and Clear weather. Move the left
+   stick sideways or press A or D to set the line 75 cm left.
+   The strip below the map shows where the fronts sit on ice. Launch
+   at 58 km/h and accelerate. Press D-pad up or V to see how quickly
+   the right tire crosses the line. In a replay, press X or Tab for
+   graphs and move the left stick sideways or press R to isolate a
+   wheel. Compare the outer edge, middle and inner edge of the tread.
+   At Split grip, try braking from 100 km/h from three starting lines.
+
+   For a standing start, open Setup and choose Assists. On Limited
+   slip, press X or Space. See the same four seconds on the split
+   climb with and without a clutch between each pair of wheels.
+   Press A or Return to watch. Compare front left and front right
+   on the torque graph. Try the rear clutch on its own.
+
+   On Limited slip or Drive motors press Y or R for the dynamometer.
+   A or Return runs a power sweep on four linked belts. Pin the result
+   with X or Space. Change Charge to 5% and start again. Press LB or [
+   to compare power at matched speeds. Move left and right by 1 km/h
+   or up and down by 10. Press L3 or G for peak belt power.
+
+   Choose Free pedals to use RT and LT or W and S for two minutes.
+   Try Hold the line to match five loads in 20 seconds. Stay
+   within 2 km/h. Your score is the share of time in the band. Start
+   backing off the accelerator before you reach the green band.
+   R3 or E saves the finished readings as CSV. F opens the folder.
+   B or Esc leaves the stand and discards these temporary runs.
+
+   Back in Setup, change the clutches with left and right. In Drive
+   motors, select Rear only or Front only to cut power to one motor.
+   Start a fresh car. Press D-pad up or V until Power & brakes appears.
+   The orange bars show how much forward torque goes from one wheel
+   to the other. Try Cross-axle crawl in The Quarry with traction
+   control off. Watch a wheel spin in the air, then try the same
+   run with both clutches. Both motors and Open are the stock settings.
+
+10. Press D-pad left or 8 at the title or on Pause for Build a lane.
+    Go right three times to Flight test. Start at 80 km/h and coast.
+    See how long all four tires leave the ground. Open Replay, then
+    click the left stick or press W for What if? Choose Flat section 2
+    to remove the first ramp. Compare the second landing.
+
+11. In Challenges, select Classic and Timed circuit. Follow the gates.
+    On the results screen select a section with left and right.
+    Change the length with LB and RB or the bracket keys. Choose
+    Practice to return to the exact car, position and speed at entry.
+    Gas or brake starts the clock. A or Return starts without a pedal.
+
+    In a section result, move left or right to compare speed at the
+    same point on the road. LB and RB jump further. A negative time
+    means you were ahead. Retry to race your quicker section or use
+    B or Esc to see your full lap again. A practice time lasts until
+    the next lap and never replaces your saved full circuit record.
+
+12. Start First tracks in Build. Use a little power to keep 24 km/h.
+    Look at the front and rear rut depths. Menu or Esc shows a cross
+    section. Retry on these tracks keeps the worked lane and starts a
+    fresh car. Move the left stick sideways or press A and D to try
+    a different line. Move the right stick sideways or press W and S
+    to see other sections. Press Y or R to refill the lane.
+
+    In a replay, click the left stick or press W. Compare a repeat
+    with fresh ground, or a fresh run with firm beds. Also try Mud
+    run, Loose shoulder or your own layout. A Soft bed yields under
+    load where you choose snow, mud or gravel. The lane code starts
+    fresh. A saved drive includes the ruts from previous passes.
+
+    Stop a few seconds into Loose shoulder. The left tires bring up
+    grit and the right side is still clean. Drive on to see the mud
+    collect on the other side. Orbit the car or use Photo mode.
+    Rewind and watch the spray build up again.
+
+13. Drive Flight test again and pause after landing. Squeeze LT
+    or press Delete to choose a retry point. Move between events
+    with LB and RB or the brackets. Pick a point shortly before
+    takeoff. Y or R zooms in. Left and right move along the graph.
+    LT and RT or comma and period step by 2 ms.
+
+    A or Return sets the point. Release both pedals. Apply power or
+    brake to start, or press A or Return again to coast. Try changing
+    your approach. Restart with Y or R. Open Pause to restore your
+    original drive or keep the new one. Save a drive before leaving
+    to keep a permanent copy. Practice is for free drive only and
+    earns no medals.
+
+14. Choose Long shot in Build. Coast into the ball, then brake hard
+    before the first pair of pins. Watch the ball camera. Can you get
+    all three pins with one hit? In Replay, press L3 or W and choose
+    Remove balls. Compare the Objects page and watch both runs.
+
+    Select Objects at exit to place a gate, drum, ball or pins at the
+    end of any section. A blue gate counts when both posts stay put
+    until the rear of the car is through. Avoid orange drums and try
+    to tip the white pins. Ball distance measures progress along the
+    lane. Codes with objects start with PG2. Loose depth uses PG3
+    with or without objects. Crosswind uses PG4. The game also reads
+    earlier PG1 codes.
+
+    Try Thread the gates, High clearance and Snow cones. In Snow
+    cones, steer away from the orange drum before you reach the ice.
+    Retry on the same tracks to see if you can improve your line.
+
+15. Try Full site, H Container slalom. Move the left stick sideways
+    once or use A or D to aim at a stack. Keep the rolling start and
+    coast into it at 36 km/h. The five bars in the close-up show tire
+    movement from bottom to top. The white marks keep the peaks.
+
+    In Replay, close the graphs. Press L3 or W and accept Tire stacks,
+    Fixed. Press A or Return again to watch the two impacts together.
+    Use RB or the right bracket to advance from body contact to tire
+    travel and then energy. Try the stacks at the ends of the rail by
+    Short rally in the Quarry. There is more room behind those posts.
+
+16. In Build a lane, choose Heavy hitter. Keep the 100 km/h start,
+    coast straight at the ball and brake hard when it leaves the car.
+    The ball can fly over the drum and knock down both pins. If the
+    car hits the drum as well, start braking a little earlier.
+
+    After six seconds, choose Replay from Pause or press P. Close
+    any graphs and press L3 or W. Accept Target mass at 200% and
+    press A or Return again to compare the two impacts. Press X or
+    Tab to close the graph and follow both balls. A or Space plays.
+    Try finding the lightest ball that still tips both pins.
+
+17. Open Setup with Options or O. On Car, move up three rows to
+    Tire set. Press X or Space for the tire workshop. Leave Road
+    selected and press A or Return to compare it with Studded on the
+    ice climb. Press A or Return again to watch both cars. B or Esc
+    twice brings you back. Now fit Studded, reduce tread depth to
+    1.6 mm and try the same hill.
+
+    Change All four to fit a set, or mix the front and rear axles.
+    R3 or U opens inspection. Use the arrows to change axle and set.
+    Spin the wheel with A or Return. LB and RB or the brackets let
+    you see the grooves recede. B or Esc goes back to the workshop.
+
+    For your own attempt, select a test and press X or Space. This
+    starts a new drive using your driver aids. The weather applies
+    for this start. You keep the tire set, tread depth, pressure and
+    temperatures. Y or R in the workshop restores new Road tires
+    at 290 kPa. The air temperature stays where you left it.
+
+    For a longer ice run, set the temperature to -5 C and fit fresh
+    Winter or Studded tires. Choose Freezing fog on North Pass. Try
+    reaching both timing lines without touching a marker or rail.
+
+18. In the tire workshop, press LB or [ once from Ice climb to
+    select Rear leak, or twice for Front leak. Press A or Return
+    to see the effect of a rapid puncture at 100 km/h. The driver
+    coasts, loses pressure on the right after 1.5 s, then brakes at
+    3.5 s. Compare the Tires and Braking measurements. A or Return
+    shows both tires. R3 or G finds the lowest pressure in view.
+
+    For your own live drive, press X or Space in the workshop.
+    Listen for the opening burst and then the beat of a collapsed
+    tire. Try to keep the car on the straight. A fresh start repeats
+    the fault. Choosing another station clears it.
+
+    You can also inject a leak into a recording. Pause in Replay
+    with a few seconds of driving left. Close the graphs. Open
+    What if? with L3 or W and choose Puncture. Pick a wheel and
+    rate. The leak starts at the selected time. The original
+    keeps its air unless your drive already damaged a tire.
+
+19. Choose Lockup in the tire workshop, three steps left from Ice
+    climb. A or Return compares two stops from 155 km/h. The driver
+    brakes for 5.8 seconds and then pulls away. One car has ABS off.
+    Use the Tires page for the deepest flat spot. Press A or Return
+    to see where each tire lost rubber and how much it lost.
+
+    Play from the braking zone. Listen as the car pulls away and the
+    same patch of rubber hits the road on each turn. In tire graphs,
+    white marks the section touching the road. To try the stop yourself
+    choose ABS in Assists first. X or Space starts a fresh drive with
+    your pedals, steering and assist settings.
+
+20. In the garage, flick the right stick vertically or press 0 to
+    open North Pass. Select T1 Timber Run two rows down. On the
+    keyboard, pressing 0 on the north map switches between N1 and T1.
+    Press Y or R for Raised suspension and a standing start.
+
+    Try the first jump at 60 km/h, then 80. Check the peak load at
+    each corner with D-pad up or V. Reach the wind farm through six
+    sectors of gravel, mud, rock and a spring. The stage timer starts
+    where the rear axle crosses the first checkerboard. A rough
+    landing can cost you time and bodywork. If you leave the trail
+    or turn back, the timer stops and you can keep exploring.
+
+    Watch the top left or the center screen. Both distances count
+    down from your car. At a hairpin, the next corner may already
+    be in view while the braking cue still names the one under you.
+    The suggested pace changes with tires, brake fade and weather.
+    You drive. It cannot see obstacles or pick your line. In Setup
+    > View > Mountain notes, select Linked notes for directions
+    alone, One note for a smaller display, or Off.
+
+    Get a fastest time on either road and try the same direction
+    and weather again. The blue car starts when you cross the line.
+    Best here shows your earlier speed and pedals at today's spot,
+    even if the car has left you behind. The blue line on the map
+    turns orange where you braked. In Setup > View, switch Personal
+    ghost off to keep just the split times. Y on the keyboard also
+    toggles it. A time from an older version needs a new best to
+    record the car.
+
+    On the map, press G or flick the right stick up or down for
+    sectors and records. Choose T2 to run the other way. Try to use
+    less energy on the return. For Snowfall, try Winter tires and
+    set Limited slip in Assists to Both axles for the rocky climb.
+
+21. On the same map, try N1 Forest ascent or N2 Summit descent for
+    8.53 km on pavement. Here, hitting even a roadside marker costs
+    you the timed run. Can you reach the valley with more charge
+    than you had at the top? Start with room in the battery and
+    watch the power reading on the long downhill stretches.
+
+22. Choose Mountain Tour in the garage, five rows down or Y on
+    the keyboard. Pick a road with up and down. Pick the weather
+    with left and right. Try the gravel climb in rain first, then
+    try the downpour with a passenger and cargo adding 225 kg.
+
+    A or Return starts the full event. Each stage has three stars.
+    Get to the finish, match the time and meet the energy target.
+    You can earn them on separate runs. Watch the deadline. On a
+    descent a negative target means you need to bring charge back.
+
+    Want to see a tricky turn first? Press X or Space on the board.
+    LB and RB or the brackets jump between sectors. Press Y or R
+    to practice the selected sector with a fresh car. Press A or
+    Return to roll, or start with either pedal. Pause and click
+    the right stick or press Y to go back to the Tour.
+
+In Build, use up and down to choose a field, left and right to change
+it. Select a section with the left stick or A and D. Y or R mirrors
+it, including the objects. X or Space copies it to the next section.
+Flick the right stick sideways or use Z and C to undo or redo.
+Flick it up or press I to change the view. LT and RT or comma and
+period change the launch speed 1 km/h at a time. Try Low range at
+10 km/h with Raised suspension. Watch for an unloaded tire.
+
+A or Return drives the lane and remembers it. The Layout row holds
+33 layouts and up to six recent drives. Open the map after
+a run to see your peak load for each section. Compare two starting
+lines or use a different suspension without changing your car setup.
+Command-C and Command-V copy and paste a lane code. It includes the
+layout, weather, speed, starting line and suspension choice. My car
+uses your own suspension. Tires, driving aids and cargo stay local.
+B or Esc closes the editor without saving changes.
+
+Press up once from Layout to reach Crosswind. Each section can have
+four fans blowing across the road. Left blows left, right blows right.
+Each step adds 6 m/s up to 42 m/s. Y or R moves the bank to the other
+side. The cabinets are solid. PG4 codes store all eight wind settings
+with the surfaces, relief, material depth, objects and launch setup.
+
+Try Crosswind at 90 km/h. The two bars show the air reaching the front
+and rear of your car. Watch the nose turn as each end enters the wind.
+Try the same thing on Ice gale at 74 km/h, then Air drift at 92 km/h.
+Aim for six clean gates with no damage. Replay > L3 or W > Lane lets
+you remove the fans, reverse them or turn them down. Compare the air
+speed, force and torque graphs while the same inputs play back. The
+first push gives a short pulse to the side the car is pushed towards.
+Adjust it under Steering and suspension in Haptics.
+
+In Call it, coast straight into the ball at 75 km/h. Brake immediately.
+The gust can put the left pin down without touching the right. Leave
+the car where it is and try Reverse wind in replay. In Bend it, use
+85 km/h with the stock car and see if both pins fall. The second fan
+bank helps the ball curve back to the middle. With the fans off the
+same shot clips the orange drum and misses both pins. The short bar
+shows the ball's width against the pin marks. Wind speed follows the
+ball, even when it bounces above the jets. Open What if? and run the
+test. With one ball the Wind page shows both paths and their biggest
+gap. Press A or Return to watch from the first drum hit or pin down.
+
+Try Powder pass, Scree, Split slope or Mud staircase. Choose a shape
+from Flat through Rock ledges, set either side to snow, gravel or mud
+and set Loose depth. Right adds material in 30 mm steps up to 180 mm.
+Past that the layer holds firm. Drive twice on the same tracks, then
+open Replay and try What if? with fresh ground.
+
+On Pause, the overhead strip shows ruts in teal and banks in amber.
+Move the right stick up or down or use comma and period to follow
+the section in 125 mm steps. Click the strip or scroll to pick a slice.
+The cross section shows the fresh surface as a dashed line and the
+firm base in grey. Click Deepest to return to the biggest rut.
+
+The hardest climb is Mud staircase. Fit Trail tires and limited slip
+on both axles. In Build switch off traction control with R3 or 2.
+Use light throttle and try to hold 14 km/h down the middle. Now try
+starting 65 cm to the left. A stop still lets you reverse and try again.
+
+For a quick suspension test, copy a whole line below. Paste it in
+Build. Coast at 54 km/h. The first course has four humps under the
+left tires. The second puts them under the right tires.
+
+PG1-7N1P-6600-0000-0000-0000-0000-0000-0000-0000-AMAJ
+PG1-7N1P-P600-0000-0000-0000-0000-0000-0000-0000-VT6Z
+
+On the other Test areas tabs, flick the right stick or press W or S
+to choose the weather. A or Return applies it and starts the drive.
+Choose the main straight and roll at 100 km/h in Downpour. Feel the
+left tires enter the first pool before the right ones. Use D-pad Up
+or V to show tire loads and water depth. Choose Clear to go back to
+the original surfaces. Temperatures have their own setting in Car.
+
+For a longer drive, open Challenges and press X or Space for Test
+days. Choose a five-test program. Tire wear, heat, damage and charge
+follow you between tests. Choose Next test to save the next start or
+Service and continue to repair once. The service keeps your current
+charge and motor temperatures. R or Y retries from the exact start of
+this test. In the day list, A or Return resumes. Y or R starts over.
+Your previous checkpoint stays available until you advance again.
+Most medals wins. Ties favor no service, then the shorter total time.
+All eight days have a combined 120 medals. These are separate from
+the 120 you can earn in the 40 individual tests.
+
+On Second set, the car starts on worn tires. Choosing service early
+means fresh tires for Read the water. Waiting gives you a chance to
+repair damage before the final lap. Watch the overhead strip for the
+deepest pools. When any tire loses over 20% of its grip to water,
+the clock runs at triple speed. Try staying near 68 km/h, then see if
+changing your line lets you travel faster.
+
+On First snow, try Both ways. Link slides on the long straight. The
+score is twice your shorter total, so a long slide each way beats
+three in one direction. For Spot landing, aim for a 6.50 m jump.
+Only your longest flight counts. Cross both gates for a score.
+
+Outside Build, use left and right for 5 km/h steps or LT and
+RT for 1 km/h. On a keyboard use comma and period for fine adjustment.
+Y or R restores the suggested approach. Set 0 km/h to start at rest.
+Scored challenges always use their own starts.
+
+Try Left curb on the full map. Set a rolling start and coast straight.
+Watch the front left toe change when you catch the edge. On the map,
+move the left stick sideways or press A and D to set the curb height.
+Y or R restores 97 mm. In Replay, with graphs closed, click the left
+stick or press W, then A or Return to compare with a flush road. Try
+the same at 60 km/h. A second press opens the alignment graph.
+
+See what each tire is doing
+
+Open Inspect with D-pad down in a drive or LB in Replay. On a
+keyboard use I. Press Y or R for Tire forces. Use the arrows to switch
+between force, grip, slip, tread bands, flat spots and tire heat. For
+heat, go left once from road force. Read the inner, middle and outer
+temperatures in degrees C. The four floating labels show the hottest
+strip and pressure of each tire. Colored bars run from the driver's
+left to the driver's right. LB and RB or the brackets select a tire.
+Go left again for Flat spots. The ring turns with the tire and the
+marker at the bottom shows the road. Each of the 32 bars shows how
+much extra rubber a locked wheel lost there. 100 micrometres (µm)
+equals 0.1 mm. Use A or Space to show or hide the body.
+Try a bumpy climb with the body hidden. Press B or Esc to keep the view
+as you drive. RB or C takes you back to the regular cameras.
+
+During a drive, Menu or Esc opens Pause. In Replay, press A or Space
+to play and pause. Use LT and RT or comma and period to step by 2 ms.
+Hold Y or press Return to take the wheel from the selected point. A
+takeover continues as free driving.
+
+In Replay, open Graphs with X or Tab. Use LB and RB or the bracket
+keys to find Tire load, Motor speed or Impact and road loads. Click
+the right stick or press G to find the biggest peak. Click the left
+stick or press Z to zoom in. Options or V pins a reading. Step forward
+and back to see what changed. E exports the visible interval.
+
+Try What if? after a hard stop on Split grip. Open Replay, close any
+graphs, then click L3 or press W. Pick ABS and press A or Return to
+run the same inputs again with ABS off. Compare the stopping distances.
+Press A or Return again to see the wheel with the largest change in
+slip. The white line is your original run. B or Esc returns to the
+results, then to the original replay. Nothing here changes a score.
+
+The original is on the left. The test is on the right. Move the right
+stick to orbit both cars. With a wheel selected, push the left stick up
+or scroll to follow it. Check Road and Tread to see a wheel lock or
+spin. In a comparison, Y cycles through an overlay, the test car alone
+and two views. Press X or Tab to show or hide the graph.
+
+Save a drive from Pause with RB or K. Open Saved drives with LB in
+Pause, or press F6. Choose a numbered slot and press Y or K to keep
+that drive separate. LB or RB switches to the previous copy. A watches
+a recording. B takes you back to the car you left paused. X races the
+saved car and R3 resumes at its last instant. Both replace the current
+drive. While paused in free drive, click L3 on another recording to
+compare. A white line shows the saved values on the same plot.
+
+Photograph a jump or the instant a panel bends. In Pause press D-pad
+right, in Replay press Options with graphs closed, or press F7 during
+a drive. LB from Camera opens Time. On the keyboard use [ and ].
+Choose a moment with up and down and jump to it with right. L3 and R3
+or comma and period step 2 ms. The real car stays where you left it.
+
+Use the right stick to orbit, the left to pan and triggers to zoom.
+With a mouse, drag to orbit, right drag to pan and scroll to zoom.
+Try the Tracking shot preset on a jump. Under Lens switch Motion from
+Follow to Tripod at 1/30 s. Watch what sharpens and what streaks.
+
+Press A or Return to save a PNG. X or U hides the tools. Press Options
+or E to see your pictures in Finder. B or Esc cancels an exposure or
+returns to the same drive. F8 outside Photo mode saves a screenshot.
+
+To save a movie, go to Time, choose a moment and press LB or [ for
+Clip. Choose a duration, speed, camera and readings. Try the moment
+of first contact at 10% speed. Dolly follows a spin from a constant
+angle. Output sets the shape, including a vertical frame. X or U
+plays a silent preview. A or Return saves an MP4 with game sound
+unless you choose Silent. B or Esc cancels the export. You can
+switch apps while the movie renders. Use Options or E to find it
+in Finder.
+
+Press Options or O for Setup. From the first page, LB once takes you
+to Display and twice to Graphics. Tab moves forward through the pages.
+For a smoother frame rate, try Medium and reduce render scale. The
+instrument panel stays sharp. Haptics options and tests depend on your
+controller and its connection.
+
+If you have a Steam Controller, try Options then X. Select Tire slip,
+two rows below Strength. Hold RT fully down to spin the tires on ice
+with traction control off. Release it and hold LT for a tightening bend.
+Feel for the first distinct ticks just before the tires begin to slide.
+The faster pulses tell you how much the loaded contact patches slip.
+
+Try L3 during either test. Release both triggers, check TC on the map
+and drive the same exercise for yourself. L3 while driving shows the
+signal meter. R3 there switches between Crisp and Classic. ABS taps
+the brake side. A traction cut taps the accelerator side. Both cues
+come through the grips. The trigger springs do not change resistance.
+
+In Graphics, move down six rows to Lighting. From Clear day, move
+left once for Moonlight. The long straight has floodlights. For an
+unlit road try North Pass. Hold A and tap B to switch between high
+and low beams. On the keyboard press backslash. A and D-pad up, or
+apostrophe, switches the lamps off or back to dipped. Try the same
+bend with a cracked or disconnected headlamp. Replay remembers the
+switches. You can also change the time of day in Photo mode.
+In freezing fog, try the same stretch from the driver’s seat
+with both settings. High beams light up the fog in front of you.
+Rain and snow also catch the beams. Bloom controls camera glare.
+
+Dynamic resolution is the last Graphics option. Leave it off for
+a fixed scale. For a demanding night drive, try 70%. This lets the
+road view shrink to 70% of the render scale you selected. The game
+keeps it at or above 50% of the output. It follows the frame target
+on Display and restores detail after the load falls. Menus, photos
+and exported videos keep the selected resolution. Display also has
+performance readings that show the current scene resolution.
+
+For uneven motion at a steady frame rate, try Display > Frame pacing.
+Immediate sends each frame as soon as possible. Timed can smooth the
+motion on a fast screen and add some delay. Set Performance overlay
+to Detailed. The bars show time between displayed frames. Amber marks
+frames over 120% of the target interval. P95 shows the slower tail.
+Age is the median time from preparing a frame to its reported display.
+The timing graph needs a screen that reports presentation times.
+
+Try driving straight through First tracks, then repeat in the ruts.
+Move the next pass sideways to find unbroken snow. The sound and
+texture change at each tire as it presses the surface down. Use
+Road surface in Haptics to adjust this effect on a supported controller.
+
+From the first page of Setup, LB three times opens Sound. Adjust
+tire slip and ABS, roads, motors, wind or impacts with left and right.
+Use X on a controller or Space on a keyboard to play a five-second
+example. Night reduces the loudest hits. The View page lets you change
+chase distance and reduce movement in the driver's seat.
+
+The game works offline. Settings, records, screenshots and saved drives
+stay on this Mac under ~/Library/Application Support/Proving Ground.
+Use Driver guide → About to open that folder. K saves the current drive
+and L loads it. The game retains up to 15 minutes per recording.
+See LICENSE.txt for the game code and Credits.txt for the vehicle
+source, adaptations and separate CC BY 4.0 license.
+
+This is an independent simulation. Do not use simulated vehicle behavior
+or damage to draw conclusions about real driving or crash safety.

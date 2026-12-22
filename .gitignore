@@ -1,0 +1,22 @@
+/build*/
+/dist/
+/runs/
+/scratch/
+*.dSYM/
+.DS_Store
+*.xcuserstate
+/Proving Ground.app/
+/Proving Ground.zip
+*.pyc
+__pycache__/
+/assets/local/
+/Repaired Highland.glb
+
+# Private development journal, hardware recordings and local test output
+/MASTER.md
+/LOCAL-GUIDE.md
+/reports/
+*.profraw
+*.profdata
+.env
+.env.*

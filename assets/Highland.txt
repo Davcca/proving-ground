@@ -1,0 +1,27 @@
+2024 Tesla Model 3 Highland
+RBLXSupercars (https://sketchfab.com/RBLXSupercars)
+https://sketchfab.com/3d-models/2024-tesla-model-3-fd22be415215453693d67e33aa7812d0
+Uploader brandonleong28
+https://sketchfab.com/3d-models/tesla-model-3-2024-36c52f3f89f6439c90310f14e8ff33f2
+
+Mesh licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Public copy
+https://github.com/erictfree/Carbon-Footprint-AI-Visualizer/tree/af4bef33ca371b24c1f043486f09a13571f4919b/models/tesla-model-3-2024
+Located using the credits and source digest in Tesla Studio
+https://github.com/aditano/tesla-studio/tree/main/public/models/highland
+Original GLB SHA-256
+6ef6933d93ee0812d4049446a38e9b46273cab03b21be1e2ef1d502eccdb684b
+
+Proving Ground adapts the source geometry to an SI axle frame and new ride
+height. Changes include new finishes, moving parts, live instruments, light
+control, mirrors, number plates, replacement 18-inch running gear and
+deformation weights. The wheel arches, detachable panels, mounts and collision
+surfaces have been adapted for this simulation. The EV 01 version also
+replaces exterior and steering emblems, switchgear and dashboard labels.
+The hood and trunk have new ambient lighting calculated after removing
+the emblems. Attribution covers Highland.pgmesh and EV01.visibility. The supplied geometry remains available under CC BY 4.0.
+
+This independent simulation is unaffiliated with Tesla and Euro NCAP.
+Vehicle names and registered marks belong to their respective owners.
+Game results do not predict real crash outcomes.

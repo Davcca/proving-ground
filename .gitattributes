@@ -1,0 +1,4 @@
+*.pgmesh binary
+*.pgc binary
+*.visibility binary
+*.inc linguist-generated=true
