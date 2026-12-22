@@ -1,6 +1,16 @@
 # Curb reconstruction and steering test
 
-Neutral coast at 60 km/h, symmetric mass. Driver inputs and scores remain separate from this controlled run.
+[![A red sedan hits a curb, drifts away from an intact blue reference in a matched coast, then repeats the 50 m test after a tie rod repair](media/curb.gif)](https://github.com/Davcca/proving-ground/releases/download/v1.118/Proving-Ground-Curb.mp4)
+
+**The red car drifts 2.64 m to the left.** Its front left steering link has shortened by 2.41 mm. The blue ghost shows where the intact car goes. In the last run, replacing only the link brings the red car back to 0.00 m of drift.
+
+The simulation branches just before the front wheel reaches a 97 mm curb. One branch hits the curb and the other crosses flat pavement. Both cars then start a separate 50 m coast in neutral at 60 km/h, with symmetric mass, matched tire conditions and no steering input. The final run keeps the rest of the damaged car unchanged. The table also includes the two runs with their original tire histories.
+
+[Watch at 50 fps with sound](https://github.com/Davcca/proving-ground/releases/download/v1.118/Proving-Ground-Curb.mp4) · [Run the experiment](../CONTRIBUTING.md#reproduce-the-steering-experiment) · [Source](../sim/experiment.cpp) · [Download for Mac](https://github.com/Davcca/proving-ground/releases/tag/v1.118)
+
+The vehicle adapts work by RBLXSupercars / brandonleong28 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Sources and changes](../assets/Highland.txt)
+
+## Measured branches
 
 - PASS  No reference during blind runs
 - PASS  Recreated the flush branch from the pre-contact save
